@@ -7,7 +7,7 @@ jnv is designed for navigating JSON, offering an interactive JSON viewer and jq 
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/jnv:1": {}
+    "ghcr.io/yonch/devcontainer-features/jnv:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ jnv is designed for navigating JSON, offering an interactive JSON viewer and jq 
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/jnv/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/jnv/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

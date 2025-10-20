@@ -7,7 +7,7 @@ Kyverno (Greek for “govern”) is a policy engine designed specifically for Ku
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/kyverno:1": {}
+    "ghcr.io/yonch/devcontainer-features/kyverno:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ Kyverno (Greek for “govern”) is a policy engine designed specifically for Ku
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/kyverno/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/kyverno/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

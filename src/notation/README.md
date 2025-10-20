@@ -7,7 +7,7 @@ Notation is a CLI project to add signatures as standard items in the registry ec
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/notation:1": {}
+    "ghcr.io/yonch/devcontainer-features/notation:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ Notation is a CLI project to add signatures as standard items in the registry ec
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/notation/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/notation/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

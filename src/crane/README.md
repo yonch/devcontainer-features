@@ -7,7 +7,7 @@ crane is a tool for interacting with remote images and registries.
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/crane:1": {}
+    "ghcr.io/yonch/devcontainer-features/crane:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ crane is a tool for interacting with remote images and registries.
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/crane/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/crane/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

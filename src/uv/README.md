@@ -7,7 +7,7 @@ A single tool to replace pip, pip-tools, pipx, poetry, pyenv, virtualenv, and mo
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/uv:1": {}
+    "ghcr.io/yonch/devcontainer-features/uv:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ A single tool to replace pip, pip-tools, pipx, poetry, pyenv, virtualenv, and mo
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/uv/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/uv/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

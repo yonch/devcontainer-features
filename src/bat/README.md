@@ -7,7 +7,7 @@ A cat(1) clone with syntax highlighting and Git integration.
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/bat:1": {}
+    "ghcr.io/yonch/devcontainer-features/bat:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ A cat(1) clone with syntax highlighting and Git integration.
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/bat/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/bat/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
