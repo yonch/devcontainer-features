@@ -7,7 +7,7 @@ Reducing cognitive load by automating commit message generation, allowing develo
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/gic:1": {}
+    "ghcr.io/yonch/devcontainer-features/gic:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ Reducing cognitive load by automating commit message generation, allowing develo
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/gic/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/gic/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

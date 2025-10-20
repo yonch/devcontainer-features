@@ -7,7 +7,7 @@ K3d is a lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distri
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/k3d:1": {}
+    "ghcr.io/yonch/devcontainer-features/k3d:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ K3d is a lightweight wrapper to run k3s (Rancher Lab's minimal Kubernetes distri
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/k3d/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/k3d/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

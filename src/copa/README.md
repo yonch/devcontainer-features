@@ -7,7 +7,7 @@ Project Copacetic: Directly patch container image vulnerabilities. Copa is a CLI
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/copa:1": {}
+    "ghcr.io/yonch/devcontainer-features/copa:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ Project Copacetic: Directly patch container image vulnerabilities. Copa is a CLI
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/copa/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/copa/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

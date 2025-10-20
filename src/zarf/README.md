@@ -7,7 +7,7 @@ Zarf eliminates the complexity of air gap software delivery for Kubernetes clust
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/zarf:1": {}
+    "ghcr.io/yonch/devcontainer-features/zarf:1": {}
 }
 ```
 
@@ -22,4 +22,4 @@ Zarf eliminates the complexity of air gap software delivery for Kubernetes clust
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/zarf/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/zarf/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

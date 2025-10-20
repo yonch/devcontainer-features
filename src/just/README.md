@@ -7,7 +7,7 @@ A command runner. Just is a handy way to save and run project-specific commands.
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/just:1": {}
+    "ghcr.io/yonch/devcontainer-features/just:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ A command runner. Just is a handy way to save and run project-specific commands.
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/just/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/just/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

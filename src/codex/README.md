@@ -7,7 +7,7 @@ A CLI for AI-assisted coding, using OpenAI models to help with programming tasks
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/codex:1": {}
+    "ghcr.io/yonch/devcontainer-features/codex:1": {}
 }
 ```
 
@@ -17,4 +17,4 @@ A CLI for AI-assisted coding, using OpenAI models to help with programming tasks
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/codex/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/codex/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

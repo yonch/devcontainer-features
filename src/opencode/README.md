@@ -7,7 +7,7 @@ AI coding agent, built for the terminal. An open-source alternative to Claude Co
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/opencode:1": {}
+    "ghcr.io/yonch/devcontainer-features/opencode:1": {}
 }
 ```
 
@@ -27,4 +27,4 @@ AI coding agent, built for the terminal. An open-source alternative to Claude Co
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/opencode/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/opencode/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._

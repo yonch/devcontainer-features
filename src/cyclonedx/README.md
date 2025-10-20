@@ -7,7 +7,7 @@ cyclonedx is a command-line tool for working with Software Bill of Materials (SB
 
 ```json
 "features": {
-    "ghcr.io/jsburckhardt/devcontainer-features/cyclonedx:1": {}
+    "ghcr.io/yonch/devcontainer-features/cyclonedx:1": {}
 }
 ```
 
@@ -21,4 +21,4 @@ cyclonedx is a command-line tool for working with Software Bill of Materials (SB
 
 ---
 
-_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/jsburckhardt/devcontainer-features/blob/main/src/cyclonedx/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/yonch/devcontainer-features/blob/main/src/cyclonedx/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
